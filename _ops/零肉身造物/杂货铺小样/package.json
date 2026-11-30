@@ -1,0 +1,1 @@
+{ "name": "zahuopu-mock", "private": true, "description": "杂货铺小样：C 白昼货架的 3D 出图用", "dependencies": { "three": "0.187.0" } }
